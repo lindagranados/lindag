@@ -1,0 +1,342 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+}
+
+body {
+    background: rgba(0, 0, 0, 0.932);
+    color: white;
+    font-family: "Playfair Display", sans-serif;
+    margin: 0;
+    padding: 0px 0px;
+    width: 100%;
+    overflow-x: hidden; /* Prevent horizontal scrollbar */
+}
+
+/* the dot style font */
+.dot-style {
+    font-family: "Codystar", sans-serif;
+    font-weight: 400;
+    font-style: normal;
+    text-align: center;
+}
+
+header {
+    height: 500px;
+    align-content: center;
+}
+
+/*For my name: Linda */
+#name {
+    font-size: 100px;
+    position: relative;
+    top: -40px;
+}
+
+/*For title: software engineer  */
+#identity {
+    font-size: 50px;
+    position: relative;
+    top: -70px;
+}
+
+
+/* For the HEY word */
+#header-title {
+    font-size: 100px;
+    margin-top:0;
+    letter-spacing: 5px;
+    margin-bottom: 30px;
+}
+
+/* For the home page  */
+.linda-container {
+    display: flex;
+    background: #1d1d1d;
+    min-height: 500px;
+}
+
+.image-caption {
+    display: flex;
+    align-items: center;
+    margin: 10px;
+    text-align:center;
+
+}
+.lindag-image {
+    /* border: 2px dotted white; */
+    height: 500px;
+    width: 400px;
+    border-radius: 20px
+}
+
+.brief-intro {
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+    margin: 10px 25px 10px 0;
+    font-family: "Playfair Display", serif;
+    font-optical-sizing: auto;
+    font-weight: 500;
+    font-style: normal;
+    font-size: 20px;
+}
+
+/*New Q & A Code*/
+section.q-and-a {
+    padding: 10px 30px;
+}
+
+.oval-shape {
+    display: flex;
+    justify-content: flex-start;
+    align-items: center;
+    border: 2px solid white;
+    border-radius: 50px;
+    height: 40px;
+    width: 500px;
+    padding: 0 15px;
+    margin-bottom: 10px;
+}
+
+
+.answer-shape {
+    display: flex;
+    justify-content: flex-start;
+    align-items: center;
+    border: 2px dotted white;
+    padding: 5px 10px;
+    max-width: 500px;
+    flex-wrap: wrap;
+}
+
+/*End of Q & A Section*/
+
+
+/* For the scroll down button */
+.scroll-down-circle {
+    display: flex;
+    width: 100px;
+    height: 100px;
+    background-color: transparent;
+    border: 2px dotted white;
+    border-radius: 50%;
+    justify-self: center;
+    position: relative;
+    bottom: 80px;
+}
+
+.scroll-rectangle {
+    height: 50px;
+    width: 20px;
+    border: 2px dotted white;
+    background-color: transparent;
+    justify-self: center;
+    position: relative;
+    left: 30px;
+    top: 10px;
+}
+
+
+footer {
+    text-align: center;
+    padding: 10px 5px;
+    background: #1b1b1b;
+    color: white;
+    width: 100%;
+    clear: both;
+}
+
+/* For the header navigations: home, contact, etc.*/
+nav {
+    display: flex;
+    justify-content: flex-end;
+    margin: 15px 5px;
+}
+
+nav a {
+    display: inline-block;
+    text-align: center;
+    font-family: "Codystar", sans-serif;
+    font-size: 16px;
+    padding: 5px 5px;
+    border-radius: 12px;
+    border: 2px dotted white;
+    color: white;
+    text-decoration: none;
+    margin: 0px 10px;
+}
+
+nav a:hover {
+    border: 2px solid white;
+}
+
+nav a:active {
+    border: 2px solid white;
+    background: white;
+    color: black;
+    font-weight: bold;
+}
+
+/* START OF THE PROJECT'S PAGE*/
+.dot-headers {
+    font-family: "Codystar", serif;
+    font-size: 50px;
+    padding: 10px 20px;
+}
+
+.projects {
+    padding: 0 100px 10px;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    flex-wrap: wrap;
+    align-content: center;
+    flex-direction: row;
+    font-family: "CodyStar", sans-serif;
+}
+
+.project-container {
+    display: inline-flex;
+    border: 2px dotted white;
+    justify-content: center;
+    align-items: center;
+    flex-shrink: 2;
+    flex-wrap: wrap;
+    align-content: space-around;
+    flex-direction: column;
+    width: 500px;
+    height: 300px;
+    margin: 10px 0;
+}
+
+.label {
+    font-size: 60px;
+}
+
+a.explore-button {
+    border-top: 2px dotted white;
+    width: 100%;
+    height: auto;
+    font-size:30px;
+    color: white;
+    text-align: center;
+    text-decoration: none;
+    padding-top: 20px;
+}
+
+a.explore-button:visited {
+    color: lightsteelblue;
+    text-decoration: none;  
+}
+
+a.explore-button:hover {
+    font-size: 31px;
+}
+
+.explore-button:active {
+    font-size: 31px;
+    color: rgb(188, 188, 188);
+}
+
+
+/*END OF THE PROJECT'S PAGE*/
+
+
+.socials, .contact-form {
+    padding: 0px 30px 20px;
+}
+
+/* For the contact form*/
+
+.contact-title {
+    font-size: 30px;
+    text-align: center;
+    border-bottom: 2px dotted white;
+    width: 100%;
+}
+.contact-design {
+    font-family: "CodyStar", sans-serif;
+    font-size: 18px;
+    border: 2px dotted white;
+    padding: 10px 30px;
+    border-radius: 15px;
+    max-width: 500px;
+}
+
+label {
+    display: block;
+    margin: 3px 0;
+}
+
+input, textarea {
+    width: 100%;
+    color: white;
+    background: black;
+    margin: 3px 0;
+}
+
+.submitButton {
+    margin: 5px auto;
+    border-radius: 12px;
+    padding: 5px;
+    border: 2px dotted white;
+    cursor: pointer;
+}
+
+.submitButton:hover {
+    background: hsl(210, 5%, 50%);
+}
+
+.submitButton:active {
+    background: transparent;
+    border: 2px solid white;
+}
+
+/* End of the contact form */
+
+/* For the social links */
+.linkedin-icon {
+    color: white;
+    transition: color 0.3s;
+}
+
+div.li {
+    display: inline-flex;
+    flex-direction: column; /* Stack children vertically */
+    border: 2px dotted white;
+    border-radius: 12px;
+    padding: 15px;
+    align-items: flex-start;    /* Center items horizontally */
+    width: 25%;
+    justify-content: center;
+}
+
+.icon {
+    height: 30px;
+}
+
+/* End of the social links*/
+
+/*HTML/CSS PAGE*/
+.project-demos {
+    padding: 0 20px;
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+
+}
+
+.project-box {
+    padding: 10px; /*Changes the space around the content inside of the projects*/
+    margin: 10px; /*Changes the space around the boxes*/
+    height: 350px;
+    width: 350px;
+    display: inline-flex;
+    justify-content: space-between; /*Changes the spacing between title, summary, etc.*/
+    flex-direction: column;
+    border: 5px dotted white;
+
+}
+
+/* End of the project details */
